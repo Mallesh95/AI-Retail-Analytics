@@ -1,0 +1,50 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Node dependencies
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment files
+.env
+.env.production
+.env.development
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS specific files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Project generated artifacts (keeping folders but ignoring generated outputs)
+models/*.joblib
+dataset/processed/*.csv
+reports/*.pdf
+reports/*.html
+/poster/*.pdf
+/poster/*.jpg
+/poster/*.png
+/ppt/*.pptx
+/ppt/*.pdf
