@@ -1,0 +1,76 @@
+{
+    "dataset_statistics": {
+        "total_rows": 18000,
+        "total_columns": 34,
+        "date_range": {
+            "start": "2022-01-01",
+            "end": "2026-06-29"
+        }
+    },
+    "missing_values": {
+        "Order_ID": 0,
+        "Order_Date": 0,
+        "Customer_ID": 0,
+        "Customer_Name": 0,
+        "Gender": 0,
+        "Age": 0,
+        "Region": 0,
+        "State": 0,
+        "City": 0,
+        "Category": 0,
+        "SubCategory": 0,
+        "Brand": 0,
+        "Product_Name": 0,
+        "Quantity": 0,
+        "Unit_Price": 0,
+        "Discount": 0,
+        "Sales": 0,
+        "Profit": 0,
+        "Payment_Mode": 0,
+        "Delivery_Days": 0,
+        "Order_Status": 0,
+        "Delivery_Status": 0,
+        "Year": 0,
+        "Month": 0,
+        "Month_Name": 0,
+        "Quarter": 0,
+        "Weekday": 0,
+        "Season": 0,
+        "Profit_Margin": 0,
+        "Discount_Percentage": 0,
+        "Recency_Days": 0,
+        "Frequency_Orders": 0,
+        "Monetary_Value": 0,
+        "CLV": 0
+    },
+    "summary_statistics": {
+        "sales": {
+            "mean": 28685.117748888886,
+            "min": 37.03,
+            "max": 247705.45,
+            "sum": 516332119.47999996
+        },
+        "profit": {
+            "mean": 6706.019205,
+            "min": -8838.58,
+            "max": 116851.06,
+            "sum": 120708345.69
+        }
+    },
+    "top_categories": {
+        "Sports": 2652,
+        "Electronics": 2631,
+        "Fashion": 2625,
+        "Furniture": 2532,
+        "Groceries": 2529,
+        "Home Appliances": 2522,
+        "Beauty": 2509
+    },
+    "top_regions": {
+        "East": 3800,
+        "South": 3753,
+        "West": 3633,
+        "Central": 3446,
+        "North": 3368
+    }
+}

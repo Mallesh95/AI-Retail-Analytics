@@ -1,0 +1,55 @@
+{
+    "Optimal_K": 5,
+    "Silhouette_Score": 0.28306948163546913,
+    "Inertia": 4094.840518767057,
+    "Total_Customers": 2000,
+    "Cluster_Centers": {
+        "Hibernating": {
+            "Recency": 158.59962049335863,
+            "Frequency": 6.749525616698293,
+            "Monetary": 116361.3951612903,
+            "CLV": 116361.3951612903,
+            "Average_Order_Value": 17551.41051470246,
+            "Order_Count": 6.749525616698293
+        },
+        "Champions": {
+            "Recency": 107.10862619808309,
+            "Frequency": 13.418530351437699,
+            "Monetary": 488079.72753993614,
+            "CLV": 488079.7275399361,
+            "Average_Order_Value": 37069.12725264368,
+            "Order_Count": 13.418530351437699
+        },
+        "At Risk": {
+            "Recency": 598.3793103448276,
+            "Frequency": 6.098522167487685,
+            "Monetary": 156608.8250738916,
+            "CLV": 156608.8250738916,
+            "Average_Order_Value": 26956.472395965284,
+            "Order_Count": 6.098522167487685
+        },
+        "Potential Loyalists": {
+            "Recency": 118.7705779334501,
+            "Frequency": 10.651488616462347,
+            "Monetary": 244829.38199649737,
+            "CLV": 244829.38199649737,
+            "Average_Order_Value": 23380.73360497652,
+            "Order_Count": 10.651488616462347
+        },
+        "Loyal Customers": {
+            "Recency": 184.83678756476684,
+            "Frequency": 7.572538860103627,
+            "Monetary": 338475.49455958547,
+            "CLV": 338475.49455958547,
+            "Average_Order_Value": 46115.68974153919,
+            "Order_Count": 7.572538860103627
+        }
+    },
+    "Cluster_Distribution": {
+        "Potential Loyalists": 571,
+        "Hibernating": 527,
+        "Loyal Customers": 386,
+        "Champions": 313,
+        "At Risk": 203
+    }
+}

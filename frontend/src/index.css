@@ -1,47 +1,304 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800;900&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
+/* ═══════════════════════════════════════════════════════════════
+   DESIGN SYSTEM — AI Retail Analytics
+   Premium glassmorphic SaaS dashboard
+═══════════════════════════════════════════════════════════════ */
+
 @layer base {
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
   body {
-    @apply bg-slate-50 text-slate-900 font-sans antialiased transition-colors duration-200;
+    @apply bg-slate-50 text-slate-900 font-sans antialiased transition-colors duration-300;
+    font-feature-settings: 'cv11', 'ss01';
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
   }
-  
-  /* Custom scrollbar styling */
-  ::-webkit-scrollbar {
-    width: 6px;
-    height: 6px;
+
+  .dark body { @apply bg-slate-950 text-slate-100; }
+
+  /* ── Typography Scale ─────────────────────────────────── */
+  h1 { @apply font-display font-bold tracking-tight text-slate-900  dark:text-white;      }
+  h2 { @apply font-display font-bold tracking-tight text-slate-800  dark:text-slate-100;  }
+  h3 { @apply font-display font-semibold           text-slate-800  dark:text-slate-100;  }
+  h4 { @apply font-display font-semibold           text-slate-700  dark:text-slate-200;  }
+  h5 { @apply              font-semibold           text-slate-700  dark:text-slate-200;  }
+  h6 { @apply              font-semibold           text-slate-600  dark:text-slate-300;  }
+  p  { @apply                                      text-slate-600  dark:text-slate-400 leading-relaxed; }
+
+  /* ── Focus Rings ──────────────────────────────────────── */
+  :focus-visible {
+    @apply outline-none ring-2 ring-primary-500/60 ring-offset-2;
+    ring-offset-color: theme('colors.white');
   }
-  ::-webkit-scrollbar-track {
-    @apply bg-transparent;
-  }
-  ::-webkit-scrollbar-thumb {
-    @apply bg-slate-300 dark:bg-slate-700 rounded-full;
-  }
-  ::-webkit-scrollbar-thumb:hover {
-    @apply bg-slate-400 dark:bg-slate-600;
-  }
+  .dark :focus-visible { ring-offset-color: theme('colors.slate.950'); }
+
+  /* ── Text Selection ───────────────────────────────────── */
+  ::selection { @apply bg-primary-500/20 text-primary-900; }
+  .dark ::selection { @apply bg-primary-500/30 text-primary-100; }
+
+  /* ── Custom Scrollbar ─────────────────────────────────── */
+  ::-webkit-scrollbar         { width: 5px; height: 5px; }
+  ::-webkit-scrollbar-track   { @apply bg-transparent; }
+  ::-webkit-scrollbar-thumb   { @apply bg-slate-300 dark:bg-slate-700 rounded-full; }
+  ::-webkit-scrollbar-thumb:hover { @apply bg-slate-400 dark:bg-slate-600; }
+  *      { scrollbar-width: thin; scrollbar-color: #cbd5e1 transparent; }
+  .dark *{ scrollbar-color: #334155 transparent; }
 }
 
-.glass-panel {
-  @apply bg-white/80 backdrop-blur-md border border-slate-200/50 shadow-sm transition-all duration-300;
-}
+@layer components {
 
-.dark .glass-panel {
-  @apply bg-slate-900/80 backdrop-blur-md border border-slate-800/80 shadow-md;
-}
-
-/* Premium gradient animations */
-@keyframes pulse-gradient {
-  0%, 100% {
-    background-position: 0% 50%;
+  /* ═══════════════════════════════════════════════════════
+     GLASSMORPHISM
+  ═══════════════════════════════════════════════════════ */
+  .glass {
+    @apply bg-white/80 backdrop-blur-md border border-white/50 shadow-glass;
   }
-  50% {
-    background-position: 100% 50%;
+  .dark .glass {
+    @apply bg-slate-900/75 backdrop-blur-md border border-slate-700/40 shadow-glass-dark;
   }
+
+  .glass-card {
+    @apply bg-white/95 backdrop-blur-lg border border-slate-200/60 shadow-card rounded-2xl;
+    transition: box-shadow 0.25s ease, transform 0.25s ease;
+  }
+  .dark .glass-card {
+    @apply bg-slate-900/90 backdrop-blur-lg border border-slate-800/70 shadow-card-dark;
+  }
+  .glass-card:hover {
+    @apply shadow-card-hover;
+    transform: translateY(-2px);
+  }
+
+  .glass-panel {
+    @apply bg-white/80 backdrop-blur-md border border-slate-200/50 shadow-sm transition-all duration-300;
+  }
+  .dark .glass-panel {
+    @apply bg-slate-900/80 backdrop-blur-md border border-slate-800/80 shadow-md;
+  }
+
+  /* ═══════════════════════════════════════════════════════
+     CARD SYSTEM
+  ═══════════════════════════════════════════════════════ */
+  .card-base {
+    @apply bg-white dark:bg-slate-900 rounded-2xl
+           border border-slate-200/70 dark:border-slate-800/80
+           shadow-card transition-all duration-250;
+  }
+  .card-interactive {
+    @apply card-base cursor-pointer hover:shadow-card-hover hover:-translate-y-0.5;
+  }
+
+  /* ═══════════════════════════════════════════════════════
+     SIDEBAR NAVIGATION
+  ═══════════════════════════════════════════════════════ */
+  .nav-item {
+    @apply flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium
+           transition-all duration-200 cursor-pointer select-none;
+    @apply text-slate-500 hover:bg-slate-100/80 hover:text-slate-800;
+    @apply dark:text-slate-400 dark:hover:bg-slate-800/70 dark:hover:text-slate-200;
+  }
+  .nav-item-active {
+    @apply bg-gradient-primary text-white shadow-primary-glow;
+  }
+
+  /* ═══════════════════════════════════════════════════════
+     BADGE VARIANTS
+  ═══════════════════════════════════════════════════════ */
+  .badge {
+    @apply inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold;
+  }
+  .badge-primary { @apply bg-primary-100 text-primary-700 dark:bg-primary-900/40 dark:text-primary-300; }
+  .badge-success { @apply bg-success-100 text-success-700 dark:bg-success-900/40 dark:text-success-300; }
+  .badge-warning { @apply bg-warning-100 text-warning-700 dark:bg-warning-900/40 dark:text-warning-300; }
+  .badge-danger  { @apply bg-danger-100  text-danger-700  dark:bg-danger-900/40  dark:text-danger-300;  }
+  .badge-accent  { @apply bg-accent-100  text-accent-700  dark:bg-accent-900/40  dark:text-accent-300;  }
+  .badge-neutral { @apply bg-slate-100   text-slate-600   dark:bg-slate-800      dark:text-slate-300;   }
+
+  /* ═══════════════════════════════════════════════════════
+     BUTTON SYSTEM
+  ═══════════════════════════════════════════════════════ */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 font-semibold rounded-xl
+           transition-all duration-200 select-none cursor-pointer;
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500/60 focus-visible:ring-offset-2;
+    @apply disabled:opacity-50 disabled:cursor-not-allowed disabled:pointer-events-none;
+  }
+  .btn-xs  { @apply px-2.5 py-1    text-xxs; }
+  .btn-sm  { @apply px-3   py-1.5  text-xs; }
+  .btn-md  { @apply px-4   py-2.5  text-sm; }
+  .btn-lg  { @apply px-6   py-3.5  text-base; }
+
+  .btn-primary {
+    @apply bg-primary-500 text-white hover:bg-primary-600 active:bg-primary-700;
+    @apply shadow-sm shadow-primary-500/25 hover:shadow-primary-glow;
+  }
+  .btn-secondary {
+    @apply bg-slate-100 text-slate-700 hover:bg-slate-200 active:bg-slate-300;
+    @apply dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700;
+  }
+  .btn-outline {
+    @apply border border-slate-300 dark:border-slate-700 bg-transparent;
+    @apply text-slate-700 dark:text-slate-300;
+    @apply hover:bg-slate-50 dark:hover:bg-slate-800/60;
+  }
+  .btn-ghost {
+    @apply bg-transparent text-slate-600 dark:text-slate-400;
+    @apply hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-800 dark:hover:text-slate-200;
+  }
+  .btn-danger {
+    @apply bg-danger-500 text-white hover:bg-danger-600 active:bg-danger-700;
+    @apply shadow-sm shadow-danger-500/20;
+  }
+  .btn-icon {
+    @apply p-2 rounded-xl text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-white;
+    @apply hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors duration-150;
+  }
+
+  /* ═══════════════════════════════════════════════════════
+     TREND INDICATORS
+  ═══════════════════════════════════════════════════════ */
+  .trend-up   {
+    @apply inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-xs font-semibold;
+    @apply text-success-700 bg-success-50 dark:text-success-400 dark:bg-success-900/30;
+  }
+  .trend-down {
+    @apply inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-xs font-semibold;
+    @apply text-danger-700 bg-danger-50 dark:text-danger-400 dark:bg-danger-900/30;
+  }
+  .trend-neutral {
+    @apply inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-xs font-semibold;
+    @apply text-slate-600 bg-slate-100 dark:text-slate-400 dark:bg-slate-800;
+  }
+
+  /* ═══════════════════════════════════════════════════════
+     SKELETON LOADING
+  ═══════════════════════════════════════════════════════ */
+  .skeleton {
+    @apply relative overflow-hidden rounded-lg bg-slate-200 dark:bg-slate-800;
+  }
+  .skeleton::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.5) 50%, transparent 100%);
+    background-size: 200% 100%;
+    animation: shimmer 1.8s linear infinite;
+  }
+  .dark .skeleton::after {
+    background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.06) 50%, transparent 100%);
+  }
+
+  /* ═══════════════════════════════════════════════════════
+     ICON WRAPPERS
+  ═══════════════════════════════════════════════════════ */
+  .icon-box {
+    @apply flex items-center justify-center rounded-xl p-2.5 flex-shrink-0;
+  }
+  .icon-primary { @apply bg-primary-100 text-primary-600 dark:bg-primary-900/40 dark:text-primary-400; }
+  .icon-success { @apply bg-success-100 text-success-600 dark:bg-success-900/40 dark:text-success-400; }
+  .icon-warning { @apply bg-warning-100 text-warning-600 dark:bg-warning-900/40 dark:text-warning-400; }
+  .icon-danger  { @apply bg-danger-100  text-danger-600  dark:bg-danger-900/40  dark:text-danger-400;  }
+  .icon-accent  { @apply bg-accent-100  text-accent-600  dark:bg-accent-900/40  dark:text-accent-400;  }
+  .icon-neutral { @apply bg-slate-100   text-slate-500   dark:bg-slate-800      dark:text-slate-400;   }
+
+  /* ═══════════════════════════════════════════════════════
+     INPUT FIELDS
+  ═══════════════════════════════════════════════════════ */
+  .input-base {
+    @apply w-full px-4 py-2.5 text-sm font-medium rounded-xl;
+    @apply border border-slate-200 dark:border-slate-700;
+    @apply bg-white dark:bg-slate-900;
+    @apply text-slate-800 dark:text-slate-200;
+    @apply placeholder:text-slate-400 dark:placeholder:text-slate-600;
+    @apply focus:outline-none focus:ring-2 focus:ring-primary-500/40 focus:border-primary-400;
+    @apply transition-all duration-200;
+  }
+
+  /* ═══════════════════════════════════════════════════════
+     CHART PLACEHOLDER
+  ═══════════════════════════════════════════════════════ */
+  .chart-empty {
+    @apply flex flex-col items-center justify-center rounded-xl;
+    @apply border-2 border-dashed border-slate-200 dark:border-slate-800;
+    @apply bg-slate-50/50 dark:bg-slate-900/30 text-slate-400 dark:text-slate-600;
+  }
+
+  /* ═══════════════════════════════════════════════════════
+     DIVIDER
+  ═══════════════════════════════════════════════════════ */
+  .divider {
+    @apply border-t border-slate-200/70 dark:border-slate-800/80;
+  }
+
+  /* ═══════════════════════════════════════════════════════
+     PAGE LAYOUT HELPERS
+  ═══════════════════════════════════════════════════════ */
+  .page-container { @apply space-y-6 animate-fade-in; }
+
+  .stats-grid-2  { @apply grid grid-cols-1 sm:grid-cols-2 gap-5; }
+  .stats-grid-4  { @apply grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-5; }
+  .section-grid-2{ @apply grid grid-cols-1 lg:grid-cols-2 gap-6; }
+  .section-grid-3{ @apply grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6; }
 }
 
-.animate-gradient {
-  background-size: 200% 200%;
-  animation: pulse-gradient 8s ease infinite;
+@layer utilities {
+  /* ── Text gradient ────────────────────────────────────── */
+  .text-gradient-primary {
+    background: linear-gradient(135deg, #3b6ef8, #d946ef);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .text-gradient-success {
+    background: linear-gradient(135deg, #22c55e, #4ade80);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* ── Mesh gradient backgrounds ───────────────────────── */
+  .mesh-bg {
+    background-color: #f8fafc;
+    background-image:
+      radial-gradient(at 40% 20%, hsla(228,97%,73%,0.10) 0px, transparent 55%),
+      radial-gradient(at 80% 0%,  hsla(265,97%,69%,0.07) 0px, transparent 55%),
+      radial-gradient(at 0%  50%, hsla(355,97%,69%,0.05) 0px, transparent 55%),
+      radial-gradient(at 80% 50%, hsla(228,97%,73%,0.07) 0px, transparent 55%);
+  }
+  .dark .mesh-bg {
+    background-color: #020617;
+    background-image:
+      radial-gradient(at 40% 20%, hsla(228,97%,73%,0.05) 0px, transparent 55%),
+      radial-gradient(at 80% 0%,  hsla(265,97%,69%,0.04) 0px, transparent 55%),
+      radial-gradient(at 0%  50%, hsla(355,97%,69%,0.03) 0px, transparent 55%),
+      radial-gradient(at 80% 50%, hsla(228,97%,73%,0.03) 0px, transparent 55%);
+  }
+
+  /* ── Animate gradient background ─────────────────────── */
+  .animate-gradient {
+    background-size: 200% 200%;
+    animation: gradientShift 8s ease infinite;
+  }
+
+  /* ── Text utilities ───────────────────────────────────── */
+  .text-balance { text-wrap: balance; }
+  .truncate-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  /* ── No user select ───────────────────────────────────── */
+  .no-select { user-select: none; }
 }

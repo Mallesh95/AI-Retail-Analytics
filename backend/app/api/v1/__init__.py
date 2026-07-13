@@ -1,1 +1,4 @@
-# API v1 package initialization
+"""
+API v1 Router exports
+"""
+from .router import api_router

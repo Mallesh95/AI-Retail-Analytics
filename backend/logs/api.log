@@ -1,0 +1,905 @@
+2026-07-13 21:38:58 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 21:38:58 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 21:38:58 | WARNING  | app.repositories.csv | Dataset not found at C:\DEV\Projects\Experiments\AI-Retail-Analytics\AI-Retail-Analytics\dataset\processed\retail_dataset.csv. Operating in fallback mode. Run Phase 4 to generate data.
+2026-07-13 21:38:58 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/health "HTTP/1.1 200 OK"
+2026-07-13 21:38:58 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 21:38:58 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 21:38:58 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 21:38:58 | WARNING  | app.repositories.csv | Dataset not found at C:\DEV\Projects\Experiments\AI-Retail-Analytics\AI-Retail-Analytics\dataset\processed\retail_dataset.csv. Operating in fallback mode. Run Phase 4 to generate data.
+2026-07-13 21:38:58 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/dashboard "HTTP/1.1 200 OK"
+2026-07-13 21:38:58 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 21:38:58 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 21:38:58 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 21:38:58 | WARNING  | app.repositories.csv | Dataset not found at C:\DEV\Projects\Experiments\AI-Retail-Analytics\AI-Retail-Analytics\dataset\processed\retail_dataset.csv. Operating in fallback mode. Run Phase 4 to generate data.
+2026-07-13 21:38:58 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/analytics/customers "HTTP/1.1 200 OK"
+2026-07-13 21:38:58 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 21:38:58 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 21:38:58 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 21:38:58 | WARNING  | app.repositories.csv | Dataset not found at C:\DEV\Projects\Experiments\AI-Retail-Analytics\AI-Retail-Analytics\dataset\processed\retail_dataset.csv. Operating in fallback mode. Run Phase 4 to generate data.
+2026-07-13 21:38:58 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/analytics/products "HTTP/1.1 200 OK"
+2026-07-13 21:38:58 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 21:38:58 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 21:38:58 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 21:38:58 | WARNING  | app.repositories.csv | Dataset not found at C:\DEV\Projects\Experiments\AI-Retail-Analytics\AI-Retail-Analytics\dataset\processed\retail_dataset.csv. Operating in fallback mode. Run Phase 4 to generate data.
+2026-07-13 21:38:58 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/analytics/regions "HTTP/1.1 200 OK"
+2026-07-13 21:38:58 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 21:38:58 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 21:38:58 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 21:38:58 | WARNING  | app.repositories.csv | Dataset not found at C:\DEV\Projects\Experiments\AI-Retail-Analytics\AI-Retail-Analytics\dataset\processed\retail_dataset.csv. Operating in fallback mode. Run Phase 4 to generate data.
+2026-07-13 21:38:58 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/insights "HTTP/1.1 200 OK"
+2026-07-13 21:38:58 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 21:38:58 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 21:38:58 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 21:38:58 | WARNING  | app.repositories.csv | Dataset not found at C:\DEV\Projects\Experiments\AI-Retail-Analytics\AI-Retail-Analytics\dataset\processed\retail_dataset.csv. Operating in fallback mode. Run Phase 4 to generate data.
+2026-07-13 21:38:58 | INFO     | httpx | HTTP Request: POST http://testserver/api/v1/predict-sales "HTTP/1.1 200 OK"
+2026-07-13 21:38:58 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 21:38:58 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 21:38:58 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 21:38:58 | WARNING  | app.repositories.csv | Dataset not found at C:\DEV\Projects\Experiments\AI-Retail-Analytics\AI-Retail-Analytics\dataset\processed\retail_dataset.csv. Operating in fallback mode. Run Phase 4 to generate data.
+2026-07-13 21:38:58 | WARNING  | app.exceptions | ValidationError — POST http://testserver/api/v1/predict-sales | body.months_ahead: Input should be greater than or equal to 1
+2026-07-13 21:38:58 | INFO     | httpx | HTTP Request: POST http://testserver/api/v1/predict-sales "HTTP/1.1 422 Unprocessable Entity"
+2026-07-13 21:38:58 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 21:38:58 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 21:38:58 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 21:38:58 | WARNING  | app.repositories.csv | Dataset not found at C:\DEV\Projects\Experiments\AI-Retail-Analytics\AI-Retail-Analytics\dataset\processed\retail_dataset.csv. Operating in fallback mode. Run Phase 4 to generate data.
+2026-07-13 21:38:58 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/customer-segments "HTTP/1.1 200 OK"
+2026-07-13 21:38:58 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 21:38:58 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 21:38:58 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 21:38:58 | WARNING  | app.repositories.csv | Dataset not found at C:\DEV\Projects\Experiments\AI-Retail-Analytics\AI-Retail-Analytics\dataset\processed\retail_dataset.csv. Operating in fallback mode. Run Phase 4 to generate data.
+2026-07-13 21:38:58 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/invalid-route "HTTP/1.1 404 Not Found"
+2026-07-13 21:38:58 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 21:48:00 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 21:48:00 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 21:48:00 | ERROR    | app.repositories.csv | Dataset not found at C:\DEV\Projects\Experiments\AI-Retail-Analytics\AI-Retail-Analytics\dataset\processed\retail_dataset.csv. Cannot proceed without dataset.
+2026-07-13 21:48:01 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 21:48:01 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 21:48:01 | ERROR    | app.repositories.csv | Dataset not found at C:\DEV\Projects\Experiments\AI-Retail-Analytics\AI-Retail-Analytics\dataset\processed\retail_dataset.csv. Cannot proceed without dataset.
+2026-07-13 21:48:01 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 21:48:01 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 21:48:01 | ERROR    | app.repositories.csv | Dataset not found at C:\DEV\Projects\Experiments\AI-Retail-Analytics\AI-Retail-Analytics\dataset\processed\retail_dataset.csv. Cannot proceed without dataset.
+2026-07-13 21:48:02 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 21:48:02 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 21:48:02 | ERROR    | app.repositories.csv | Dataset not found at C:\DEV\Projects\Experiments\AI-Retail-Analytics\AI-Retail-Analytics\dataset\processed\retail_dataset.csv. Cannot proceed without dataset.
+2026-07-13 21:48:02 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 21:48:02 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 21:48:02 | ERROR    | app.repositories.csv | Dataset not found at C:\DEV\Projects\Experiments\AI-Retail-Analytics\AI-Retail-Analytics\dataset\processed\retail_dataset.csv. Cannot proceed without dataset.
+2026-07-13 21:48:03 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 21:48:03 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 21:48:03 | ERROR    | app.repositories.csv | Dataset not found at C:\DEV\Projects\Experiments\AI-Retail-Analytics\AI-Retail-Analytics\dataset\processed\retail_dataset.csv. Cannot proceed without dataset.
+2026-07-13 21:48:03 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 21:48:03 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 21:48:03 | ERROR    | app.repositories.csv | Dataset not found at C:\DEV\Projects\Experiments\AI-Retail-Analytics\AI-Retail-Analytics\dataset\processed\retail_dataset.csv. Cannot proceed without dataset.
+2026-07-13 21:48:04 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 21:48:04 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 21:48:04 | ERROR    | app.repositories.csv | Dataset not found at C:\DEV\Projects\Experiments\AI-Retail-Analytics\AI-Retail-Analytics\dataset\processed\retail_dataset.csv. Cannot proceed without dataset.
+2026-07-13 21:48:04 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 21:48:04 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 21:48:04 | ERROR    | app.repositories.csv | Dataset not found at C:\DEV\Projects\Experiments\AI-Retail-Analytics\AI-Retail-Analytics\dataset\processed\retail_dataset.csv. Cannot proceed without dataset.
+2026-07-13 21:48:05 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 21:48:05 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 21:48:05 | ERROR    | app.repositories.csv | Dataset not found at C:\DEV\Projects\Experiments\AI-Retail-Analytics\AI-Retail-Analytics\dataset\processed\retail_dataset.csv. Cannot proceed without dataset.
+2026-07-13 21:49:02 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 21:49:02 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 21:49:02 | INFO     | app.repositories.csv | Successfully loaded dataset with 16000 records.
+2026-07-13 21:49:02 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/health "HTTP/1.1 200 OK"
+2026-07-13 21:49:02 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 21:49:02 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 21:49:02 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 21:49:02 | INFO     | app.repositories.csv | Successfully loaded dataset with 16000 records.
+2026-07-13 21:49:02 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/dashboard "HTTP/1.1 200 OK"
+2026-07-13 21:49:02 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 21:49:02 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 21:49:02 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 21:49:03 | INFO     | app.repositories.csv | Successfully loaded dataset with 16000 records.
+2026-07-13 21:49:04 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 21:49:04 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 21:49:04 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 21:49:04 | INFO     | app.repositories.csv | Successfully loaded dataset with 16000 records.
+2026-07-13 21:49:04 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/analytics/products "HTTP/1.1 200 OK"
+2026-07-13 21:49:04 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 21:49:04 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 21:49:04 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 21:49:05 | INFO     | app.repositories.csv | Successfully loaded dataset with 16000 records.
+2026-07-13 21:49:06 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 21:49:06 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 21:49:06 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 21:49:06 | INFO     | app.repositories.csv | Successfully loaded dataset with 16000 records.
+2026-07-13 21:49:07 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 21:49:07 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 21:49:07 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 21:49:07 | INFO     | app.repositories.csv | Successfully loaded dataset with 16000 records.
+2026-07-13 21:49:08 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 21:49:08 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 21:49:08 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 21:49:08 | INFO     | app.repositories.csv | Successfully loaded dataset with 16000 records.
+2026-07-13 21:49:09 | WARNING  | app.exceptions | ValidationError — POST http://testserver/api/v1/predict-sales | body.months_ahead: Input should be greater than or equal to 1
+2026-07-13 21:49:09 | INFO     | httpx | HTTP Request: POST http://testserver/api/v1/predict-sales "HTTP/1.1 422 Unprocessable Entity"
+2026-07-13 21:49:09 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 21:49:09 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 21:49:09 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 21:49:09 | INFO     | app.repositories.csv | Successfully loaded dataset with 16000 records.
+2026-07-13 21:49:09 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/customer-segments "HTTP/1.1 200 OK"
+2026-07-13 21:49:09 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 21:49:09 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 21:49:09 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 21:49:09 | INFO     | app.repositories.csv | Successfully loaded dataset with 16000 records.
+2026-07-13 21:49:09 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/invalid-route "HTTP/1.1 404 Not Found"
+2026-07-13 21:49:09 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 22:07:39 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 22:07:39 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 22:07:39 | INFO     | app.repositories.csv | Successfully loaded dataset with 16000 records.
+2026-07-13 22:07:39 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/health "HTTP/1.1 200 OK"
+2026-07-13 22:07:39 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 22:07:39 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 22:07:39 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 22:07:39 | INFO     | app.repositories.csv | Successfully loaded dataset with 16000 records.
+2026-07-13 22:07:39 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/dashboard "HTTP/1.1 200 OK"
+2026-07-13 22:07:39 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 22:07:39 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 22:07:39 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 22:07:39 | INFO     | app.repositories.csv | Successfully loaded dataset with 16000 records.
+2026-07-13 22:07:40 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/analytics/customers "HTTP/1.1 200 OK"
+2026-07-13 22:07:40 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 22:07:40 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 22:07:40 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 22:07:40 | INFO     | app.repositories.csv | Successfully loaded dataset with 16000 records.
+2026-07-13 22:07:40 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/analytics/products "HTTP/1.1 200 OK"
+2026-07-13 22:07:40 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 22:07:40 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 22:07:40 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 22:07:40 | INFO     | app.repositories.csv | Successfully loaded dataset with 16000 records.
+2026-07-13 22:07:40 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/analytics/regions "HTTP/1.1 200 OK"
+2026-07-13 22:07:40 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 22:07:40 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 22:07:40 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 22:07:40 | INFO     | app.repositories.csv | Successfully loaded dataset with 16000 records.
+2026-07-13 22:07:40 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/insights "HTTP/1.1 200 OK"
+2026-07-13 22:07:40 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 22:07:40 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 22:07:40 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 22:07:40 | INFO     | app.repositories.csv | Successfully loaded dataset with 16000 records.
+2026-07-13 22:07:40 | INFO     | httpx | HTTP Request: POST http://testserver/api/v1/predict-sales "HTTP/1.1 200 OK"
+2026-07-13 22:07:40 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 22:07:40 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 22:07:40 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 22:07:40 | INFO     | app.repositories.csv | Successfully loaded dataset with 16000 records.
+2026-07-13 22:07:40 | WARNING  | app.exceptions | ValidationError — POST http://testserver/api/v1/predict-sales | body.months_ahead: Input should be greater than or equal to 1
+2026-07-13 22:07:40 | INFO     | httpx | HTTP Request: POST http://testserver/api/v1/predict-sales "HTTP/1.1 422 Unprocessable Entity"
+2026-07-13 22:07:40 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 22:07:40 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 22:07:40 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 22:07:40 | INFO     | app.repositories.csv | Successfully loaded dataset with 16000 records.
+2026-07-13 22:07:41 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/customer-segments "HTTP/1.1 200 OK"
+2026-07-13 22:07:41 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 22:07:41 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 22:07:41 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 22:07:41 | INFO     | app.repositories.csv | Successfully loaded dataset with 16000 records.
+2026-07-13 22:07:41 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/invalid-route "HTTP/1.1 404 Not Found"
+2026-07-13 22:07:41 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 22:42:34 | INFO     | httpx | HTTP Request: GET http://testserver/health "HTTP/1.1 404 Not Found"
+2026-07-13 22:42:34 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/ml/model-metrics "HTTP/1.1 404 Not Found"
+2026-07-13 22:42:34 | INFO     | httpx | HTTP Request: POST http://testserver/api/v1/ml/predict-sales "HTTP/1.1 404 Not Found"
+2026-07-13 22:42:34 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/ml/customer-segments "HTTP/1.1 404 Not Found"
+2026-07-13 22:44:35 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 22:44:35 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 22:44:35 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 22:44:35 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 22:44:35 | INFO     | app.ml.manager | Sales Predictor model not found. Training...
+2026-07-13 22:44:37 | INFO     | app.ml.manager | Sales Predictor trained in 2.08s. Metrics: R2=1.0
+2026-07-13 22:44:37 | INFO     | app.ml.manager | Customer Segmenter model not found. Training...
+2026-07-13 22:44:44 | INFO     | app.ml.manager | Customer Segmenter trained in 7.15s. Silhouette=0.28306948163546913
+2026-07-13 22:44:44 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/health "HTTP/1.1 200 OK"
+2026-07-13 22:44:44 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/model-metrics "HTTP/1.1 200 OK"
+2026-07-13 22:44:44 | INFO     | httpx | HTTP Request: POST http://testserver/api/v1/predict-sales "HTTP/1.1 500 Internal Server Error"
+2026-07-13 22:44:44 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/customer-segments "HTTP/1.1 200 OK"
+2026-07-13 22:44:44 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 22:45:25 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 22:45:25 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 22:45:25 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 22:45:25 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 22:45:25 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 22:45:25 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 22:45:25 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/health "HTTP/1.1 200 OK"
+2026-07-13 22:45:25 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/model-metrics "HTTP/1.1 200 OK"
+2026-07-13 22:45:25 | INFO     | httpx | HTTP Request: POST http://testserver/api/v1/predict-sales "HTTP/1.1 200 OK"
+2026-07-13 22:45:25 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 22:57:01 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 22:57:01 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 22:57:01 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 22:57:01 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 22:57:01 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 22:57:01 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 22:57:01 | INFO     | app.middleware | Request completed: GET /api/v1/health - Status: 200 - Time: 0.0101s
+2026-07-13 22:57:01 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/health "HTTP/1.1 200 OK"
+2026-07-13 22:57:01 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 22:57:01 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 22:57:01 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 22:57:02 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 22:57:02 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 22:57:02 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 22:57:02 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 22:57:02 | INFO     | app.middleware | Request completed: GET /api/v1/dashboard/summary - Status: 404 - Time: 0.0010s
+2026-07-13 22:57:02 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/dashboard/summary "HTTP/1.1 404 Not Found"
+2026-07-13 22:57:03 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 22:57:03 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 22:57:03 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 22:57:03 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 22:57:03 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 22:57:03 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 22:57:03 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 22:57:03 | INFO     | app.middleware | Request completed: GET /api/v1/analytics/customers - Status: 200 - Time: 0.0639s
+2026-07-13 22:57:03 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/analytics/customers "HTTP/1.1 200 OK"
+2026-07-13 22:57:03 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 22:57:03 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 22:57:03 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 22:57:03 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 22:57:03 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 22:57:03 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 22:57:03 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 22:57:03 | INFO     | app.middleware | Request completed: POST /api/v1/predict-sales - Status: 200 - Time: 0.0524s
+2026-07-13 22:57:03 | INFO     | httpx | HTTP Request: POST http://testserver/api/v1/predict-sales "HTTP/1.1 200 OK"
+2026-07-13 22:57:03 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 22:57:03 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 22:57:03 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 22:57:03 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 22:57:03 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 22:57:03 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 22:57:03 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 22:57:03 | INFO     | app.middleware | Request completed: GET /api/v1/customer-segments - Status: 200 - Time: 0.0042s
+2026-07-13 22:57:03 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/customer-segments "HTTP/1.1 200 OK"
+2026-07-13 22:57:03 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 22:57:03 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 22:57:03 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 22:57:03 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 22:57:03 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 22:57:03 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 22:57:03 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 22:57:03 | INFO     | app.middleware | Request completed: GET /api/v1/model-metrics - Status: 200 - Time: 0.0041s
+2026-07-13 22:57:03 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/model-metrics "HTTP/1.1 200 OK"
+2026-07-13 22:57:03 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 22:57:04 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 22:57:04 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 22:57:04 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 22:57:04 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 22:57:04 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 22:57:04 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 22:57:04 | INFO     | app.middleware | Request completed: GET /api/v1/invalid-route - Status: 404 - Time: 0.0010s
+2026-07-13 22:57:04 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/invalid-route "HTTP/1.1 404 Not Found"
+2026-07-13 22:57:04 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 22:57:04 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 22:57:04 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 22:57:04 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 22:57:04 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 22:57:04 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 22:57:04 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 22:57:04 | INFO     | app.middleware | Request completed: GET /api/v1/health - Status: 200 - Time: 0.0020s
+2026-07-13 22:57:04 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/health "HTTP/1.1 200 OK"
+2026-07-13 22:57:04 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 22:57:42 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 22:57:42 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 22:57:42 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 22:57:42 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 22:57:42 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 22:57:42 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 22:57:42 | INFO     | app.middleware | Request completed: GET /api/v1/health - Status: 200 - Time: 0.0124s
+2026-07-13 22:57:42 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/health "HTTP/1.1 200 OK"
+2026-07-13 22:57:42 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 22:57:42 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 22:57:42 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 22:57:42 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 22:57:42 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 22:57:42 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 22:57:42 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 22:57:42 | INFO     | app.middleware | Request completed: GET /api/v1/dashboard - Status: 200 - Time: 0.0769s
+2026-07-13 22:57:42 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/dashboard "HTTP/1.1 200 OK"
+2026-07-13 22:57:42 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 22:57:42 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 22:57:42 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 22:57:42 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 22:57:42 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 22:57:42 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 22:57:42 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 22:57:42 | INFO     | app.middleware | Request completed: GET /api/v1/analytics/customers - Status: 200 - Time: 0.0776s
+2026-07-13 22:57:42 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/analytics/customers "HTTP/1.1 200 OK"
+2026-07-13 22:57:44 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 22:57:44 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 22:57:44 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 22:57:44 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 22:57:44 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 22:57:44 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 22:57:44 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 22:57:44 | INFO     | app.middleware | Request completed: POST /api/v1/predict-sales - Status: 200 - Time: 0.0651s
+2026-07-13 22:57:44 | INFO     | httpx | HTTP Request: POST http://testserver/api/v1/predict-sales "HTTP/1.1 200 OK"
+2026-07-13 22:57:44 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 22:57:44 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 22:57:44 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 22:57:44 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 22:57:44 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 22:57:44 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 22:57:44 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 22:57:44 | INFO     | app.middleware | Request completed: GET /api/v1/customer-segments - Status: 200 - Time: 0.0054s
+2026-07-13 22:57:44 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/customer-segments "HTTP/1.1 200 OK"
+2026-07-13 22:57:44 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 22:57:44 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 22:57:44 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 22:57:45 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 22:57:45 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 22:57:45 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 22:57:45 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 22:57:45 | INFO     | app.middleware | Request completed: GET /api/v1/model-metrics - Status: 200 - Time: 0.0071s
+2026-07-13 22:57:45 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/model-metrics "HTTP/1.1 200 OK"
+2026-07-13 22:57:45 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 22:57:45 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 22:57:45 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 22:57:45 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 22:57:45 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 22:57:45 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 22:57:45 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 22:57:45 | INFO     | app.middleware | Request completed: GET /api/v1/invalid-route - Status: 404 - Time: 0.0005s
+2026-07-13 22:57:45 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/invalid-route "HTTP/1.1 404 Not Found"
+2026-07-13 22:57:45 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 22:57:45 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 22:57:45 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 22:57:45 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 22:57:45 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 22:57:45 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 22:57:45 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 22:57:45 | INFO     | app.middleware | Request completed: GET /api/v1/health - Status: 200 - Time: 0.0030s
+2026-07-13 22:57:45 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/health "HTTP/1.1 200 OK"
+2026-07-13 22:57:45 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 23:00:39 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 23:00:39 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 23:00:39 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 23:00:39 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 23:00:39 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 23:00:39 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 23:00:39 | INFO     | app.middleware | Request completed: GET /api/v1/health - Status: 200 - Time: 0.0152s
+2026-07-13 23:00:39 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/health "HTTP/1.1 200 OK"
+2026-07-13 23:00:39 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 23:00:39 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 23:00:39 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 23:00:39 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 23:00:39 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 23:00:39 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 23:00:39 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 23:00:40 | INFO     | app.middleware | Request completed: GET /api/v1/dashboard - Status: 200 - Time: 0.0737s
+2026-07-13 23:00:40 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/dashboard "HTTP/1.1 200 OK"
+2026-07-13 23:00:40 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 23:00:40 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 23:00:40 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 23:00:40 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 23:00:40 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 23:00:40 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 23:00:40 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 23:00:40 | INFO     | app.middleware | Request completed: GET /api/v1/analytics/customers - Status: 200 - Time: 0.0828s
+2026-07-13 23:00:40 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/analytics/customers "HTTP/1.1 200 OK"
+2026-07-13 23:00:40 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 23:00:40 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 23:00:40 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 23:00:40 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 23:00:40 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 23:00:40 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 23:00:40 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 23:00:40 | INFO     | app.middleware | Request completed: POST /api/v1/predict-sales - Status: 200 - Time: 0.0755s
+2026-07-13 23:00:40 | INFO     | httpx | HTTP Request: POST http://testserver/api/v1/predict-sales "HTTP/1.1 200 OK"
+2026-07-13 23:00:40 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 23:00:40 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 23:00:40 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 23:00:40 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 23:00:40 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 23:00:40 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 23:00:40 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 23:00:40 | INFO     | app.middleware | Request completed: GET /api/v1/customer-segments - Status: 200 - Time: 0.0046s
+2026-07-13 23:00:40 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/customer-segments "HTTP/1.1 200 OK"
+2026-07-13 23:00:40 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 23:00:40 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 23:00:40 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 23:00:41 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 23:00:41 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 23:00:41 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 23:00:41 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 23:00:41 | INFO     | app.middleware | Request completed: GET /api/v1/model-metrics - Status: 200 - Time: 0.0061s
+2026-07-13 23:00:41 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/model-metrics "HTTP/1.1 200 OK"
+2026-07-13 23:00:41 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 23:00:41 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 23:00:41 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 23:00:41 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 23:00:41 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 23:00:41 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 23:00:41 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 23:00:41 | INFO     | app.middleware | Request completed: GET /api/v1/invalid-route - Status: 404 - Time: 0.0024s
+2026-07-13 23:00:41 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/invalid-route "HTTP/1.1 404 Not Found"
+2026-07-13 23:00:41 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 23:00:41 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 23:00:41 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 23:00:41 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 23:00:41 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 23:00:41 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 23:00:41 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 23:00:41 | INFO     | app.middleware | Request completed: GET /api/v1/health - Status: 200 - Time: 0.0028s
+2026-07-13 23:00:41 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/health "HTTP/1.1 200 OK"
+2026-07-13 23:00:41 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 23:18:07 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 23:18:07 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 23:18:07 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 23:18:07 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 23:18:07 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 23:18:07 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 23:18:07 | INFO     | app.middleware | Request completed: GET /api/v1/health - Status: 200 - Time: 0.0096s
+2026-07-13 23:18:07 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/health "HTTP/1.1 200 OK"
+2026-07-13 23:18:07 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 23:18:07 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 23:18:07 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 23:18:07 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 23:18:07 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 23:18:07 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 23:18:07 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 23:18:07 | INFO     | app.middleware | Request completed: GET /api/v1/dashboard - Status: 200 - Time: 0.0491s
+2026-07-13 23:18:07 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/dashboard "HTTP/1.1 200 OK"
+2026-07-13 23:18:07 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 23:18:07 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 23:18:07 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 23:18:08 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 23:18:08 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 23:18:08 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 23:18:08 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 23:18:08 | INFO     | app.middleware | Request completed: GET /api/v1/analytics/customers - Status: 200 - Time: 0.0527s
+2026-07-13 23:18:08 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/analytics/customers "HTTP/1.1 200 OK"
+2026-07-13 23:18:08 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 23:18:08 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 23:18:08 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 23:18:08 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 23:18:08 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 23:18:08 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 23:18:08 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 23:18:08 | INFO     | app.middleware | Request completed: POST /api/v1/predict-sales - Status: 200 - Time: 0.0593s
+2026-07-13 23:18:08 | INFO     | httpx | HTTP Request: POST http://testserver/api/v1/predict-sales "HTTP/1.1 200 OK"
+2026-07-13 23:18:08 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 23:18:08 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 23:18:08 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 23:18:08 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 23:18:08 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 23:18:08 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 23:18:08 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 23:18:08 | INFO     | app.middleware | Request completed: GET /api/v1/customer-segments - Status: 200 - Time: 0.0037s
+2026-07-13 23:18:08 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/customer-segments "HTTP/1.1 200 OK"
+2026-07-13 23:18:08 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 23:18:08 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 23:18:08 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 23:18:08 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 23:18:08 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 23:18:08 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 23:18:08 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 23:18:08 | INFO     | app.middleware | Request completed: GET /api/v1/model-metrics - Status: 200 - Time: 0.0045s
+2026-07-13 23:18:08 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/model-metrics "HTTP/1.1 200 OK"
+2026-07-13 23:18:08 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 23:18:08 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 23:18:08 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 23:18:08 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 23:18:08 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 23:18:08 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 23:18:08 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 23:18:08 | INFO     | app.middleware | Request completed: GET /api/v1/invalid-route - Status: 404 - Time: 0.0010s
+2026-07-13 23:18:08 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/invalid-route "HTTP/1.1 404 Not Found"
+2026-07-13 23:18:08 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 23:18:08 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 23:18:08 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 23:18:09 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 23:18:09 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 23:18:09 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 23:18:09 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 23:18:09 | INFO     | app.middleware | Request completed: GET /api/v1/health - Status: 200 - Time: 0.0025s
+2026-07-13 23:18:09 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/health "HTTP/1.1 200 OK"
+2026-07-13 23:18:09 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 23:26:46 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 23:26:46 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 23:26:47 | INFO     | watchfiles.main | 48 changes detected
+2026-07-13 23:26:47 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 23:26:47 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 23:26:47 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 23:26:47 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 23:26:47 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:26:47 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:26:48 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:26:48 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:26:48 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:26:49 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:26:49 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:26:49 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:26:50 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:26:50 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:26:51 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:26:51 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:26:51 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:26:52 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:26:52 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:26:53 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:26:53 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:26:53 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:26:54 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:26:54 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:26:55 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:26:55 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:26:55 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:26:56 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:26:56 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:26:57 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:26:57 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:26:57 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:26:58 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:26:58 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:26:59 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:26:59 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:26:59 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:00 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:00 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:01 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:01 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:02 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:02 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:02 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:03 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:03 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:04 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:04 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:05 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:05 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:05 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:06 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:06 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:07 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:07 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:07 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:08 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:08 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:09 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:09 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:09 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:10 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:10 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:11 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:11 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:11 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:12 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:12 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:13 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:13 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:13 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:14 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:14 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:15 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:15 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:15 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:16 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:16 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:17 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:17 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:17 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:18 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:18 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:19 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:19 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:19 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:20 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:20 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:21 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:21 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:21 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:22 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:22 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:23 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:23 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:24 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:24 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:24 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:25 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:25 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:26 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:26 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:26 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:27 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:27 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:28 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:28 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:28 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:29 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:29 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:30 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:30 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:30 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:31 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:31 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:32 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:32 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:33 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:33 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:33 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:34 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:34 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:35 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:35 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:35 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:36 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:36 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:37 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:37 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:37 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:38 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:38 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:39 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:39 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:39 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:40 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:40 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:41 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:41 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:41 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:42 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:42 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:43 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:43 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:43 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:44 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:44 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 23:27:45 | INFO     | watchfiles.main | 7 changes detected
+2026-07-13 23:27:45 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:46 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:46 | INFO     | watchfiles.main | 5 changes detected
+2026-07-13 23:27:46 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:47 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:47 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:47 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:48 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:48 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:49 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:49 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 23:27:49 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 23:27:49 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:49 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 23:27:49 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 23:27:49 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 23:27:49 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 23:27:49 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:50 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:50 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:50 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:51 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:51 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:52 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:52 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:52 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:53 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:53 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:54 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:54 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:54 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:55 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:55 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:56 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:56 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:56 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:57 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:57 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:58 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:58 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:58 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:59 | INFO     | watchfiles.main | 1 change detected
+2026-07-13 23:27:59 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 23:28:20 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 23:28:20 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 23:28:20 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 23:28:20 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 23:28:20 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 23:28:20 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 23:31:30 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-13 23:31:36 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 23:31:36 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 23:31:37 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 23:31:37 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 23:31:37 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 23:31:37 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 23:35:42 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-13 23:35:42 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-13 23:35:42 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-13 23:35:42 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-13 23:35:42 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-13 23:35:42 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-13 23:36:04 | INFO     | app.middleware | Request completed: GET /api/v1/dashboard - Status: 200 - Time: 0.0671s
+2026-07-13 23:36:10 | INFO     | app.middleware | Request completed: GET /api/v1/analytics/customers - Status: 200 - Time: 0.0760s
+2026-07-13 23:36:14 | INFO     | app.middleware | Request completed: GET /api/v1/analytics/products - Status: 200 - Time: 0.0820s
+2026-07-13 23:36:18 | INFO     | app.middleware | Request completed: GET /api/v1/analytics/regions - Status: 200 - Time: 0.1052s
+2026-07-13 23:56:11 | INFO     | app.middleware | Request completed: GET /api/v1/dashboard - Status: 200 - Time: 0.0555s
+2026-07-14 00:01:45 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-14 00:01:45 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-14 00:01:46 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-14 00:01:46 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-14 00:01:46 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-14 00:01:46 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-14 00:01:46 | INFO     | app.middleware | Request completed: GET /api/v1/health - Status: 200 - Time: 0.0384s
+2026-07-14 00:01:46 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/health "HTTP/1.1 200 OK"
+2026-07-14 00:01:46 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-14 00:01:46 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-14 00:01:46 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-14 00:01:46 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-14 00:01:46 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-14 00:01:46 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-14 00:01:46 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-14 00:01:46 | INFO     | app.middleware | Request completed: GET /api/v1/dashboard - Status: 200 - Time: 0.0797s
+2026-07-14 00:01:46 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/dashboard "HTTP/1.1 200 OK"
+2026-07-14 00:01:46 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-14 00:01:46 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-14 00:01:46 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-14 00:01:46 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-14 00:01:46 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-14 00:01:46 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-14 00:01:46 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-14 00:01:46 | INFO     | app.middleware | Request completed: GET /api/v1/analytics/customers - Status: 200 - Time: 0.0839s
+2026-07-14 00:01:46 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/analytics/customers "HTTP/1.1 200 OK"
+2026-07-14 00:01:46 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-14 00:01:46 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-14 00:01:46 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-14 00:01:46 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-14 00:01:46 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-14 00:01:46 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-14 00:01:46 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-14 00:01:47 | INFO     | app.middleware | Request completed: POST /api/v1/predict-sales - Status: 200 - Time: 0.0712s
+2026-07-14 00:01:47 | INFO     | httpx | HTTP Request: POST http://testserver/api/v1/predict-sales "HTTP/1.1 200 OK"
+2026-07-14 00:01:47 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-14 00:01:47 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-14 00:01:47 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-14 00:01:47 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-14 00:01:47 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-14 00:01:47 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-14 00:01:47 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-14 00:01:47 | INFO     | app.middleware | Request completed: GET /api/v1/customer-segments - Status: 200 - Time: 0.0060s
+2026-07-14 00:01:47 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/customer-segments "HTTP/1.1 200 OK"
+2026-07-14 00:01:47 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-14 00:01:47 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-14 00:01:47 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-14 00:01:47 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-14 00:01:47 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-14 00:01:47 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-14 00:01:47 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-14 00:01:47 | INFO     | app.middleware | Request completed: GET /api/v1/model-metrics - Status: 200 - Time: 0.0191s
+2026-07-14 00:01:47 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/model-metrics "HTTP/1.1 200 OK"
+2026-07-14 00:01:47 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-14 00:01:47 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-14 00:01:47 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-14 00:01:47 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-14 00:01:47 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-14 00:01:47 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-14 00:01:47 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-14 00:01:47 | INFO     | app.middleware | Request completed: GET /api/v1/invalid-route - Status: 404 - Time: 0.0010s
+2026-07-14 00:01:47 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/invalid-route "HTTP/1.1 404 Not Found"
+2026-07-14 00:01:47 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-14 00:01:47 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-14 00:01:47 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-14 00:01:47 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-14 00:01:47 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-14 00:01:47 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-14 00:01:47 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-14 00:01:47 | INFO     | app.middleware | Request completed: GET /api/v1/health - Status: 200 - Time: 0.0024s
+2026-07-14 00:01:47 | INFO     | httpx | HTTP Request: GET http://testserver/api/v1/health "HTTP/1.1 200 OK"
+2026-07-14 00:01:47 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-14 00:02:33 | INFO     | app.middleware | Request completed: GET /api/v1/dashboard - Status: 200 - Time: 0.0939s
+2026-07-14 00:02:33 | INFO     | app.middleware | Request completed: GET /api/v1/filters/options - Status: 404 - Time: 0.0115s
+2026-07-14 00:06:23 | INFO     | app.middleware | Request completed: GET /api/v1/filters/options - Status: 404 - Time: 0.0024s
+2026-07-14 00:07:01 | INFO     | app.middleware | Request completed: GET /api/v1/dashboard - Status: 200 - Time: 0.0682s
+2026-07-14 00:07:01 | INFO     | app.middleware | Request completed: GET /api/v1/filters/options - Status: 404 - Time: 0.0010s
+2026-07-14 00:11:05 | INFO     | app.middleware | Request completed: GET /api/v1/filters/options - Status: 404 - Time: 0.0020s
+2026-07-14 00:11:08 | INFO     | app.middleware | Request completed: GET /api/v1/filters/options - Status: 404 - Time: 0.0010s
+2026-07-14 00:14:03 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-14 00:14:13 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-14 00:14:13 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-14 00:14:13 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-14 00:14:13 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-14 00:14:13 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-14 00:14:13 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-14 00:14:53 | INFO     | app.middleware | Request completed: GET /api/v1/dashboard - Status: 200 - Time: 0.0856s
+2026-07-14 00:14:54 | INFO     | app.middleware | Request completed: GET /api/v1/filters/options - Status: 200 - Time: 0.0885s
+2026-07-14 00:14:54 | INFO     | app.middleware | Request completed: GET /api/v1/system/status - Status: 200 - Time: 0.1264s
+2026-07-14 00:14:56 | INFO     | app.middleware | Request completed: GET /api/v1/dashboard - Status: 200 - Time: 0.0687s
+2026-07-14 00:14:56 | INFO     | app.middleware | Request completed: GET /api/v1/filters/options - Status: 200 - Time: 0.0980s
+2026-07-14 00:14:56 | INFO     | app.middleware | Request completed: GET /api/v1/system/status - Status: 200 - Time: 0.1011s
+2026-07-14 00:14:58 | INFO     | app.middleware | Request completed: GET /api/v1/dashboard - Status: 200 - Time: 0.0661s
+2026-07-14 00:14:58 | INFO     | app.middleware | Request completed: GET /api/v1/filters/options - Status: 200 - Time: 0.0955s
+2026-07-14 00:14:58 | INFO     | app.middleware | Request completed: GET /api/v1/system/status - Status: 200 - Time: 0.1006s
+2026-07-14 00:15:00 | INFO     | app.middleware | Request completed: GET /api/v1/dashboard - Status: 200 - Time: 0.0797s
+2026-07-14 00:15:01 | INFO     | app.middleware | Request completed: GET /api/v1/filters/options - Status: 200 - Time: 0.1200s
+2026-07-14 00:15:01 | INFO     | app.middleware | Request completed: GET /api/v1/system/status - Status: 200 - Time: 0.1240s
+2026-07-14 00:15:26 | INFO     | app.middleware | Request completed: GET /api/v1/dashboard - Status: 200 - Time: 0.0614s
+2026-07-14 00:15:26 | INFO     | app.middleware | Request completed: GET /api/v1/filters/options - Status: 200 - Time: 0.0983s
+2026-07-14 00:15:26 | INFO     | app.middleware | Request completed: GET /api/v1/system/status - Status: 200 - Time: 0.1051s
+2026-07-14 00:16:41 | INFO     | app.middleware | Request completed: GET /api/v1/dashboard - Status: 200 - Time: 0.0585s
+2026-07-14 00:16:41 | INFO     | app.middleware | Request completed: GET /api/v1/filters/options - Status: 200 - Time: 0.1040s
+2026-07-14 00:16:41 | INFO     | app.middleware | Request completed: GET /api/v1/system/status - Status: 200 - Time: 0.1104s
+2026-07-14 00:17:29 | INFO     | app.middleware | Request completed: GET /api/v1/analytics/customers - Status: 200 - Time: 0.0682s
+2026-07-14 00:17:50 | INFO     | app.middleware | Request completed: GET /api/v1/analytics/products - Status: 200 - Time: 0.0868s
+2026-07-14 00:19:49 | INFO     | app.middleware | Request completed: GET /api/v1/analytics/products - Status: 200 - Time: 0.0980s
+2026-07-14 00:19:49 | INFO     | app.middleware | Request completed: GET /api/v1/filters/options - Status: 200 - Time: 0.1258s
+2026-07-14 00:20:38 | INFO     | app.middleware | Request completed: GET /api/v1/analytics/products - Status: 200 - Time: 0.0692s
+2026-07-14 00:20:46 | INFO     | app.middleware | Request completed: GET /api/v1/analytics/products - Status: 200 - Time: 0.0594s
+2026-07-14 00:20:52 | INFO     | app.middleware | Request completed: GET /api/v1/analytics/products - Status: 200 - Time: 0.0737s
+2026-07-14 00:21:00 | INFO     | app.middleware | Request completed: GET /api/v1/analytics/products - Status: 200 - Time: 0.0531s
+2026-07-14 00:21:07 | INFO     | app.middleware | Request completed: GET /api/v1/analytics/regions - Status: 200 - Time: 0.1229s
+2026-07-14 00:21:09 | INFO     | app.middleware | Request completed: GET /api/v1/dashboard - Status: 200 - Time: 0.0885s
+2026-07-14 00:21:09 | INFO     | app.middleware | Request completed: GET /api/v1/system/status - Status: 200 - Time: 0.0030s
+2026-07-14 00:21:23 | INFO     | app.middleware | Request completed: GET /api/v1/dashboard - Status: 200 - Time: 0.0603s
+2026-07-14 00:21:29 | INFO     | app.middleware | Request completed: GET /api/v1/dashboard - Status: 200 - Time: 0.0608s
+2026-07-14 00:21:33 | INFO     | app.middleware | Request completed: GET /api/v1/dashboard - Status: 200 - Time: 0.0534s
+2026-07-14 00:21:38 | INFO     | app.middleware | Request completed: GET /api/v1/dashboard - Status: 200 - Time: 0.0457s
+2026-07-14 00:21:44 | INFO     | app.middleware | Request completed: GET /api/v1/dashboard - Status: 200 - Time: 0.0499s
+2026-07-14 00:21:58 | INFO     | app.middleware | Request completed: GET /api/v1/analytics/customers - Status: 200 - Time: 0.0738s
+2026-07-14 00:22:07 | INFO     | app.middleware | Request completed: GET /api/v1/analytics/products - Status: 200 - Time: 0.0480s
+2026-07-14 00:22:11 | INFO     | app.middleware | Request completed: GET /api/v1/analytics/products - Status: 200 - Time: 0.0456s
+2026-07-14 00:22:15 | INFO     | app.middleware | Request completed: GET /api/v1/analytics/products - Status: 200 - Time: 0.0442s
+2026-07-14 00:22:20 | INFO     | app.middleware | Request completed: GET /api/v1/analytics/products - Status: 200 - Time: 0.0448s
+2026-07-14 00:22:26 | INFO     | app.middleware | Request completed: GET /api/v1/analytics/products - Status: 200 - Time: 0.0425s
+2026-07-14 00:22:55 | INFO     | app.middleware | Request completed: GET /api/v1/insights - Status: 200 - Time: 0.0394s
+2026-07-14 00:23:08 | INFO     | app.middleware | Request completed: GET /api/v1/model-metrics - Status: 200 - Time: 0.0098s
+2026-07-14 00:23:13 | INFO     | app.middleware | Request completed: OPTIONS /api/v1/predict-sales - Status: 200 - Time: 0.0015s
+2026-07-14 00:23:13 | INFO     | app.middleware | Request completed: POST /api/v1/predict-sales - Status: 200 - Time: 0.1027s
+2026-07-14 00:24:43 | INFO     | app.middleware | Request completed: GET /api/v1/customer-segments - Status: 200 - Time: 0.0040s
+2026-07-14 00:26:20 | INFO     | app.middleware | Request completed: GET /api/v1/system/status - Status: 200 - Time: 0.0026s
+2026-07-14 00:26:20 | INFO     | app.middleware | Request completed: GET /api/v1/dashboard - Status: 200 - Time: 0.0695s
+2026-07-14 00:28:38 | INFO     | app.middleware | Request completed: GET /api/v1/dashboard - Status: 200 - Time: 0.0746s
+2026-07-14 00:28:38 | INFO     | app.middleware | Request completed: GET /api/v1/filters/options - Status: 200 - Time: 0.1129s
+2026-07-14 00:28:38 | INFO     | app.middleware | Request completed: GET /api/v1/system/status - Status: 200 - Time: 0.1180s
+2026-07-14 00:28:50 | INFO     | app.middleware | Request completed: GET /api/v1/analytics/customers - Status: 200 - Time: 0.0689s
+2026-07-14 00:28:55 | INFO     | app.middleware | Request completed: GET /api/v1/analytics/customers - Status: 200 - Time: 0.0466s
+2026-07-14 00:28:59 | INFO     | app.middleware | Request completed: GET /api/v1/analytics/customers - Status: 200 - Time: 0.0496s
+2026-07-14 00:29:03 | INFO     | app.middleware | Request completed: GET /api/v1/analytics/customers - Status: 200 - Time: 0.0430s
+2026-07-14 00:29:08 | INFO     | app.middleware | Request completed: GET /api/v1/analytics/customers - Status: 200 - Time: 0.0454s
+2026-07-14 00:29:13 | INFO     | app.middleware | Request completed: GET /api/v1/analytics/customers - Status: 200 - Time: 0.0410s
+2026-07-14 00:29:31 | INFO     | app.middleware | Request completed: GET /api/v1/filters/export - Status: 200 - Time: 0.0310s
+2026-07-14 00:29:42 | INFO     | app.middleware | Request completed: GET /api/v1/filters/export - Status: 200 - Time: 0.0240s
+2026-07-14 00:29:47 | INFO     | app.middleware | Request completed: GET /api/v1/analytics/products - Status: 200 - Time: 0.0828s
+2026-07-14 00:29:49 | INFO     | app.middleware | Request completed: GET /api/v1/filters/export - Status: 200 - Time: 0.4127s
+2026-07-14 00:29:55 | INFO     | app.middleware | Request completed: GET /api/v1/analytics/regions - Status: 200 - Time: 0.0915s
+2026-07-14 00:29:56 | INFO     | app.middleware | Request completed: GET /api/v1/filters/export - Status: 200 - Time: 0.3954s
+2026-07-14 00:30:02 | INFO     | app.middleware | Request completed: GET /api/v1/insights - Status: 200 - Time: 0.0319s
+2026-07-14 00:30:10 | INFO     | app.middleware | Request completed: GET /api/v1/model-metrics - Status: 200 - Time: 0.0032s
+2026-07-14 00:30:10 | INFO     | app.middleware | Request completed: GET /visualizations/actual_vs_predicted.png - Status: 404 - Time: 0.0117s
+2026-07-14 00:30:10 | INFO     | app.middleware | Request completed: GET /visualizations/prediction_error_histogram.png - Status: 404 - Time: 0.0065s
+2026-07-14 00:30:10 | INFO     | app.middleware | Request completed: GET /visualizations/residual_plot.png - Status: 404 - Time: 0.0098s
+2026-07-14 00:30:10 | INFO     | app.middleware | Request completed: GET /visualizations/feature_importance.png - Status: 404 - Time: 0.0108s
+2026-07-14 00:30:21 | INFO     | app.middleware | Request completed: GET /api/v1/customer-segments - Status: 200 - Time: 0.0032s
+2026-07-14 00:30:23 | INFO     | app.middleware | Request completed: GET /visualizations/actual_vs_predicted.png - Status: 404 - Time: 0.0051s
+2026-07-14 00:30:23 | INFO     | app.middleware | Request completed: GET /visualizations/feature_importance.png - Status: 404 - Time: 0.0061s
+2026-07-14 00:30:23 | INFO     | app.middleware | Request completed: GET /visualizations/residual_plot.png - Status: 404 - Time: 0.0073s
+2026-07-14 00:30:23 | INFO     | app.middleware | Request completed: GET /visualizations/prediction_error_histogram.png - Status: 404 - Time: 0.0058s
+2026-07-14 00:30:25 | INFO     | app.middleware | Request completed: POST /api/v1/predict-sales - Status: 200 - Time: 0.0136s
+2026-07-14 03:02:18 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-14 03:02:18 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-14 03:02:18 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-14 03:02:18 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-14 03:02:18 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-14 03:02:18 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-14 03:06:22 | INFO     | app.middleware | Request completed: GET /api/v1/health - Status: 200 - Time: 0.0476s
+2026-07-14 03:06:22 | INFO     | app.middleware | Request completed: GET /favicon.ico - Status: 404 - Time: 0.0027s
+2026-07-14 03:11:15 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-14 03:11:18 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-14 03:11:18 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-14 03:11:18 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-14 03:11:18 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-14 03:11:18 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-14 03:11:18 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-14 03:14:33 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-14 03:14:42 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-14 03:14:42 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-14 03:14:42 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-14 03:14:42 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-14 03:14:42 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-14 03:14:42 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-14 03:17:54 | INFO     | app.middleware | Request completed: GET /api/v1/dashboard - Status: 200 - Time: 0.0351s
+2026-07-14 03:17:54 | INFO     | app.middleware | Request completed: GET /api/v1/filters/options - Status: 200 - Time: 0.0383s
+2026-07-14 03:17:54 | INFO     | app.middleware | Request completed: GET /api/v1/system/status - Status: 200 - Time: 0.0534s
+2026-07-14 03:18:01 | INFO     | app.main | Shutting down AI-Powered Retail Analytics API Backend...
+2026-07-14 03:18:03 | INFO     | app.main | Initializing AI-Powered Retail Analytics API Backend...
+2026-07-14 03:18:03 | INFO     | app.main | Configuration settings loaded for project: AI-Powered Retail Analytics Platform
+2026-07-14 03:18:03 | INFO     | app.repositories.csv | Successfully loaded dataset with 18000 records.
+2026-07-14 03:18:03 | INFO     | app.ml.manager | Initializing ML models...
+2026-07-14 03:18:03 | INFO     | app.ml.manager | Sales Predictor model loaded successfully.
+2026-07-14 03:18:03 | INFO     | app.ml.manager | Customer Segmenter model loaded successfully.
+2026-07-14 03:18:55 | INFO     | app.middleware | Request completed: GET /api/v1/analytics/customers - Status: 200 - Time: 0.1240s
